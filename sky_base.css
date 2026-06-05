@@ -1,0 +1,58 @@
+@charset "utf-8";
+
+/* Sky Base
+    Filename: sky_base.css
+*/
+
+/* Style used with all devices  and these conditions */
+
+address, article, aside, blockquote, body, cite, 
+div, dl, dt, dd, em, figcaption, figure, footer, 
+h1, html, img, 
+li, main, nav, nav a, ol, p, section, span, ul {
+   margin: 0;
+   padding: 0;
+   border: 0;
+   font-size: 100%;
+   vertical-align: baseline;
+   background: transparent;
+   -webkit-box-sizing: border-box;
+   -moz-box-sizing: border-box;
+   box-sizing: border-box;  
+   align-items: center;
+}
+
+/*Default page element styles*/
+
+body {
+
+   font-family: Verdana, Geneva, sans-serif;
+   font-size: 100%;
+   font-weight: inherit;
+   line-height: 1.2em;
+   margin: 0px;
+   padding: 0px;
+   text-decoration: none;
+   vertical-align: baseline;
+    width: 100%;
+   background: url(starly_night.jpg) 100%/cover fixed;
+}
+
+#planet {
+   text-align: center;
+}
+
+#planet img{
+   width: 25%;
+}
+
+h1 {
+   text-align: center;
+   color: yellow;
+}
+
+p {
+   text-align: center;
+   color: yellow;
+   font-weight: bold;
+}
